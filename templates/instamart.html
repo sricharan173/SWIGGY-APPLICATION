@@ -1,0 +1,289 @@
+ <DOCTYPE html>
+
+<head>
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.13.1/font/bootstrap-icons.min.css">
+
+   <link rel="stylesheet" href="../../fontawesome/fontawesome-free-7.0.0-web/css/all.css">
+
+    <title>Instamart.com</title>
+
+    <style>
+
+        *
+
+        {
+
+            margin: 0px;
+
+        }
+
+        h3{
+
+            text-align: center;
+
+            font-family: cursive;
+
+        }
+
+        .container
+
+        {
+
+            display: flex;
+
+            justify-content: space-evenly;
+
+            /* border: 2px solid black; */
+
+            box-shadow: 0px 0px 20px black;
+
+            padding: 20px;
+
+            width: 92%;
+
+            margin:30px auto;
+
+            background-color: white;
+
+        }
+
+        img{
+
+            height: 100px;
+
+            width: 100px;
+
+        }
+
+        body{
+
+            background-color: rgb(238, 236, 236);
+
+        }
+
+
+        nav{
+            display: flex;
+            justify-content: space-evenly;
+            background-color: white;
+            padding: 10px;
+            align-items: center;
+        }
+        nav>.items>h2{
+            color: blue;
+            font-family: cursive;
+        }
+        nav>.items>.inp
+        {
+             background-color: rgb(222, 230, 236);
+             padding: 5px 10px;
+             border-radius: 3px;
+        }
+        nav>.items>.inp>input
+        {
+            width: 300px;
+            padding: 7px ;
+            border: none;
+            outline: none;
+            background: transparent;
+            }
+            nav>.items>button
+            {
+                background:none;
+                border: none;
+                font-size: 20px;
+            }
+             nav>.items>button:hover
+            {
+               background-color: blue;
+               color: white;
+               padding: 10px 7px;
+               border-radius: 3px;
+            }
+            nav>.items>a{
+                text-decoration: none;
+                color: black;
+                font-size: 20px;
+                font-family:'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+            }
+
+            .img1
+            {
+                width: 100%;
+                height: 200px;
+            }
+            .container1
+            {
+               margin: 10px;
+               display: flex;
+               justify-content: space-around;
+            }
+            .container1>.items
+            {
+
+                box-shadow: 0px 0px 10px grey;
+                width: 200px;
+                border-radius: 10px;
+                background-color: white;
+            }
+    </style>
+</head>
+<body>
+    <nav>
+        <div class="items">
+            <h2>Instamart</h2>
+            <span>Explore <span style="color: orange;">plus</span></span>
+        </div>
+        
+        <div class="items">
+          <div class="inp">
+              <span ><i class="bi bi-search"></i></span><input type="text" placeholder="search for products,Brands & more">
+          </div>
+        </div>
+        
+        <div class="items">
+            <button><i class="bi bi-person-circle"></i> Login <i class="bi bi-chevron-down"></i></button>
+        </div>
+        
+        <div class="items">
+            <a href=""><i class="bi bi-cart3"></i> Cart</a>
+        </div>
+        
+        <div class="items">
+            <a href=""><i class="bi bi-shop-window"></i> Become a Seller</a>
+        </div>
+        
+        <div class="items">
+            <a href=""><i class="bi bi-three-dots-vertical"></i></a>
+        </div>
+        
+    </nav>
+    <div class="container">
+         <div class="items">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCljTzqTYK-RSbbOu6T5G06H9V5KmK8Zd3ig&s" alt="">
+            <h3>SurfExcel</h3>
+         </div>
+          <div class="items">
+            <img src="https://suprememobiles.in/cdn/shop/files/1_2ab6c803-16e7-4e9d-8177-09689c589a8a.webp?v=1738819846" alt="">
+            <h3>Mobiles</h3>
+         </div>
+         <div class="items">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMu0CiKnoujxXdsaAMuP0yeMPsQcx2j6kE_a4wbQ4qZ4yn9qWCjdSGNac1fNl7wi99gqQ&usqp=CAU" alt="">
+            <h3>Bikes</h3>
+         </div>
+         <div class="items">
+            <img src="https://rukminim2.flixcart.com/image/704/844/xif0q/shoe/4/6/h/-original-imagz5kfqvh498yd.jpeg?q=90&crop=false" alt="">
+            <h3>Shoes</h3>
+         </div>
+         <div class="items">
+            <img src="https://www.lavanyathelabel.com/cdn/shop/files/lbl101ks891_1.jpg?v=1753948908" alt="">
+            <h3>saree</h3>
+         </div>
+         <div class="items">
+            <img src="data:image/jpeg;base64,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" alt="">
+            <h3>Electronics</h3>
+         </div>
+         <div class="items">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS8EK8A7o8xeVKb5mqAoZoPrIzUpZxef0hruTy36BGmLLIPOYQqfZLfQMFq29mgaJ9GEQ0&usqp=CAU" alt="">
+            <h3>Toys</h3>
+         </div>
+    </div>
+    <div class="container1">
+            <div class="items">
+                <img class="img1" src="https://redrosemart.com/cdn/shop/files/GLOW_LOVELYADVANCEMV80GM.jpg?v=1704360588" alt="">
+                 <h3>Fair & Lovely</h3>
+                 <h3 style="color: red;"><span style="text-decoration: line-through;">110/-</span><span style="color: green;">30%offer</span><br> <i class="bi bi-currency-rupee"></i> 79/-</h3>
+            </div>
+             <div class="items">
+                <img class="img1" src="https://m.media-amazon.com/images/I/512dChFNuXL._UF1000,1000_QL80_.jpg" alt="">
+                 <h3>Ponds</h3>
+                 <h3 style="color: red;"><span style="text-decoration: line-through;">110/-</span><span style="color: green;">30%offer</span><br><i class="bi bi-currency-rupee"></i> 50/-</h3>
+            </div>
+             <div class="items">
+                <img class="img1" src="https://cdn.tirabeauty.com/v2/billowing-snowflake-434234/tira-p/wrkr/products/pictures/item/free/resize-w:1080/1113976/daqf0GG83k-1113976_1.jpg" alt="">
+                 <h3>Sunscreen</h3>
+                 <h3 style="color: red;"><span style="text-decoration: line-through;">110/-</span><span style="color: green;">30%offer</span><br><i class="bi bi-currency-rupee"></i> 450/-</h3>
+            </div>
+             <div class="items">
+                <img class="img1" src="https://www.jiomart.com/images/product/original/494409471/garnier-fructis-normal-strength-and-shine-shampoo-315-ml-product-images-o494409471-p610044534-0-202409272023.jpg?im=Resize=(420,420)" alt="">
+                 <h3>Garnier</h3>
+                 <h3 style="color: red;"><span style="text-decoration: line-through;">110/-</span><span style="color: green;">30%offer</span><br><i class="bi bi-currency-rupee"></i> 179/-</h3>
+            </div>
+            
+    </div>
+    <div class="container1">
+            <div class="items">
+                <img class="img1" src="https://redrosemart.com/cdn/shop/files/GLOW_LOVELYADVANCEMV80GM.jpg?v=1704360588" alt="">
+                 <h3>Fair & Lovely</h3>
+                 <h3 style="color: red;"><span style="text-decoration: line-through;">110/-</span><span style="color: green;">30%offer</span><br><i class="bi bi-currency-rupee"></i> 79/-</h3>
+            </div>
+             <div class="items">
+                <img class="img1" src="https://m.media-amazon.com/images/I/512dChFNuXL._UF1000,1000_QL80_.jpg" alt="">
+                 <h3>Ponds</h3>
+                 <h3 style="color: red;"><span style="text-decoration: line-through;">110/-</span><span style="color: green;">30%offer</span><br><i class="bi bi-currency-rupee"></i> 50/-</h3>
+            </div>
+             <div class="items">
+                <img class="img1" src="https://cdn.tirabeauty.com/v2/billowing-snowflake-434234/tira-p/wrkr/products/pictures/item/free/resize-w:1080/1113976/daqf0GG83k-1113976_1.jpg" alt="">
+                 <h3>Sunscreen</h3>
+                 <h3 style="color: red;"><span style="text-decoration: line-through;">110/-</span><span style="color: green;">30%offer</span><br><i class="bi bi-currency-rupee"></i> 450/-</h3>
+            </div>
+             <div class="items">
+                <img class="img1" src="https://www.jiomart.com/images/product/original/494409471/garnier-fructis-normal-strength-and-shine-shampoo-315-ml-product-images-o494409471-p610044534-0-202409272023.jpg?im=Resize=(420,420)" alt="">
+                 <h3>Garnier</h3>
+                 <h3 style="color: red;"><span style="text-decoration: line-through;">110/-</span><span style="color: green;">30%offer</span><br><i class="bi bi-currency-rupee"></i> 179/-</h3>
+            </div>
+            
+            
+    </div>
+        <div class="container1">
+            <div class="items">
+                <img class="img1" src="https://redrosemart.com/cdn/shop/files/GLOW_LOVELYADVANCEMV80GM.jpg?v=1704360588" alt="">
+                 <h3>Fair & Lovely</h3>
+                 <h3 style="color: red;"><span style="text-decoration: line-through;">110/-</span><span style="color: green;">30%offer</span><br><i class="bi bi-currency-rupee"></i> 79/-</h3>
+            </div>
+             <div class="items">
+                <img class="img1" src="https://m.media-amazon.com/images/I/512dChFNuXL._UF1000,1000_QL80_.jpg" alt="">
+                 <h3>Ponds</h3>
+                 <h3 style="color: red;"><span style="text-decoration: line-through;">110/-</span><span style="color: green;">30%offer</span><br><i class="bi bi-currency-rupee"></i> 50/-</h3>
+            </div>
+             <div class="items">
+                <img class="img1" src="https://cdn.tirabeauty.com/v2/billowing-snowflake-434234/tira-p/wrkr/products/pictures/item/free/resize-w:1080/1113976/daqf0GG83k-1113976_1.jpg" alt="">
+                 <h3>Sunscreen</h3>
+                 <h3 style="color: red;"><span style="text-decoration: line-through;">110/-</span><span style="color: green;">30%offer</span><br><i class="bi bi-currency-rupee"></i> 450/-</h3>
+            </div>
+             <div class="items">
+                <img class="img1" src="https://www.jiomart.com/images/product/original/494409471/garnier-fructis-normal-strength-and-shine-shampoo-315-ml-product-images-o494409471-p610044534-0-202409272023.jpg?im=Resize=(420,420)" alt="">
+                 <h3>Garnier</h3>
+                 <h3 style="color: red;"><span style="text-decoration: line-through;">110/-</span><span style="color: green;">30%offer</span><br><i class="bi bi-currency-rupee"></i> 179/-</h3>
+            </div>
+            
+            
+    </div>
+        <div class="container1">
+            <div class="items">
+                <img class="img1" src="https://redrosemart.com/cdn/shop/files/GLOW_LOVELYADVANCEMV80GM.jpg?v=1704360588" alt="">
+                 <h3>Fair & Lovely</h3>
+                 <h3 style="color: red;"><span style="text-decoration: line-through;">110/-</span><span style="color: green;">30%offer</span><br><i class="bi bi-currency-rupee"></i> 79/-</h3>
+            </div>
+             <div class="items">
+                <img class="img1" src="https://m.media-amazon.com/images/I/512dChFNuXL._UF1000,1000_QL80_.jpg" alt="">
+                 <h3>Ponds</h3>
+                 <h3 style="color: red;"><span style="text-decoration: line-through;">110/-</span><span style="color: green;">30%offer</span><br><i class="bi bi-currency-rupee"></i> 50/-</h3>
+            </div>
+             <div class="items">
+                <img class="img1" src="https://cdn.tirabeauty.com/v2/billowing-snowflake-434234/tira-p/wrkr/products/pictures/item/free/resize-w:1080/1113976/daqf0GG83k-1113976_1.jpg" alt="">
+                 <h3>Sunscreen</h3>
+                 <h3 style="color: red;"><span style="text-decoration: line-through;">110/-</span><span style="color: green;">30%offer</span><br><i class="bi bi-currency-rupee"></i> 450/-</h3>
+            </div>
+             <div class="items">
+                <img class="img1" src="https://www.jiomart.com/images/product/original/494409471/garnier-fructis-normal-strength-and-shine-shampoo-315-ml-product-images-o494409471-p610044534-0-202409272023.jpg?im=Resize=(420,420)" alt="">
+                 <h3>Garnier</h3>
+                 <h3 style="color: red;"><span style="text-decoration: line-through;">110/-</span><span style="color: green;">30%offer</span><br><i class="bi bi-currency-rupee"></i> 179/-</h3>
+            </div>
+            
+            
+    </div> 
+    
+</body>
+</html>
